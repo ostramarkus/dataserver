@@ -1,0 +1,173 @@
+[
+    {
+        "id": 1,
+        "quote": "I think, therefore I am.",
+        "author": "René Descartes",
+        "source": "Discourse on the Method",
+        "year": 1637,
+        "category": "historical",
+        "language": "en",
+        "note": "A concise formulation of Descartes' philosophical argument."
+    },
+    {
+        "id": 2,
+        "quote": "The only thing we have to fear is fear itself.",
+        "author": "Franklin D. Roosevelt",
+        "source": "First Inaugural Address",
+        "year": 1933,
+        "category": "historical",
+        "language": "en"
+    },
+    {
+        "id": 3,
+        "quote": "That's one small step for a man, one giant leap for mankind.",
+        "author": "Neil Armstrong",
+        "source": "Apollo 11 moon landing",
+        "year": 1969,
+        "category": "historical",
+        "language": "en",
+        "note": "The wording is widely quoted; the article 'a' was difficult to hear in the original transmission."
+    },
+    {
+        "id": 4,
+        "quote": "The unexamined life is not worth living.",
+        "author": "Socrates",
+        "source": "Plato, Apology",
+        "year": -399,
+        "category": "historical",
+        "language": "en",
+        "note": "Recorded by Plato; not a surviving text written by Socrates himself."
+    },
+    {
+        "id": 5,
+        "quote": "I have a dream.",
+        "author": "Martin Luther King Jr.",
+        "source": "March on Washington speech",
+        "year": 1963,
+        "category": "historical",
+        "language": "en"
+    },
+    {
+        "id": 6,
+        "quote": "Knowledge is power.",
+        "author": "Francis Bacon",
+        "source": "Often attributed to Bacon",
+        "year": 1597,
+        "category": "historical",
+        "language": "en",
+        "note": "A familiar shortened formulation associated with Bacon; exact wording and source are debated."
+    },
+    {
+        "id": 7,
+        "quote": "It always seems impossible until it's done.",
+        "author": "Nelson Mandela",
+        "source": "Commonly attributed quotation",
+        "year": null,
+        "category": "historical",
+        "language": "en",
+        "note": "Attribution is disputed; included as a commonly circulated attribution."
+    },
+    {
+        "id": 8,
+        "quote": "In the middle of difficulty lies opportunity.",
+        "author": "Albert Einstein",
+        "source": "Commonly attributed quotation",
+        "year": null,
+        "category": "historical",
+        "language": "en",
+        "note": "Often attributed to Einstein, but the original source is uncertain."
+    },
+    {
+        "id": 9,
+        "quote": "The secret of getting ahead is getting started.",
+        "author": "Mark Twain",
+        "source": "Commonly attributed quotation",
+        "year": null,
+        "category": "historical",
+        "language": "en",
+        "note": "Attribution is uncertain."
+    },
+    {
+        "id": 10,
+        "quote": "Be the change that you wish to see in the world.",
+        "author": "Mahatma Gandhi",
+        "source": "Commonly attributed paraphrase",
+        "year": null,
+        "category": "historical",
+        "language": "en",
+        "note": "A popular paraphrase; not a verified verbatim quotation."
+    },
+    {
+        "id": 11,
+        "quote": "Call me Ishmael.",
+        "author": "Herman Melville",
+        "source": "Moby-Dick",
+        "year": 1851,
+        "category": "book",
+        "language": "en"
+    },
+    {
+        "id": 12,
+        "quote": "It is a truth universally acknowledged...",
+        "author": "Jane Austen",
+        "source": "Pride and Prejudice",
+        "year": 1813,
+        "category": "book",
+        "language": "en"
+    },
+    {
+        "id": 13,
+        "quote": "Not all those who wander are lost.",
+        "author": "J. R. R. Tolkien",
+        "source": "The Fellowship of the Ring",
+        "year": 1954,
+        "category": "book",
+        "language": "en"
+    },
+    {
+        "id": 14,
+        "quote": "Big Brother is watching you.",
+        "author": "George Orwell",
+        "source": "Nineteen Eighty-Four",
+        "year": 1949,
+        "category": "book",
+        "language": "en"
+    },
+    {
+        "id": 15,
+        "quote": "May the Force be with you.",
+        "author": "Star Wars",
+        "source": "Star Wars: A New Hope",
+        "year": 1977,
+        "category": "film",
+        "language": "en",
+        "note": "A line associated with several characters in the Star Wars series."
+    },
+    {
+        "id": 16,
+        "quote": "I'll be back.",
+        "author": "The Terminator",
+        "source": "The Terminator",
+        "year": 1984,
+        "category": "film",
+        "language": "en"
+    },
+    {
+        "id": 17,
+        "quote": "Here's looking at you, kid.",
+        "author": "Rick Blaine",
+        "source": "Casablanca",
+        "year": 1942,
+        "category": "film",
+        "language": "en"
+    },
+    {
+        "id": 18,
+        "quote": "Why so serious?",
+        "author": "The Joker",
+        "source": "The Dark Knight",
+        "year": 2008,
+        "category": "film",
+        "language": "en"
+    }
+]
