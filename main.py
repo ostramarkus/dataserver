@@ -8,14 +8,17 @@ app = Flask(__name__)
 
 @app.route('/')
 def index():
-    return 'Data server'
+    routes = []
+    for rule in app.url_map.iter_rules():
+        routes.append((rule.endpoint, rule.rule))
+    return routes
 
 
 @app.route('/quote')
-def random_quotes():
+def random_quote():
     with open("static/json/quotes.json") as file:
         quotes = json.load(file)
-        quote = random.choice(quotes)
+        quote = random.choice(quotes['quotes'])
     return quote
 
 
@@ -25,7 +28,7 @@ def all_quotes():
 
 
 @app.route('/market')
-def home():
+def market():
     return send_from_directory("static/json/", "market.json")
 
 if __name__ == "__main__":
