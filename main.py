@@ -1,6 +1,7 @@
 from flask import Flask, send_from_directory, jsonify
 import json
 import random
+import pathlib
 
 app = Flask(__name__)
 
@@ -16,7 +17,11 @@ def index():
 
 @app.route('/quote')
 def random_quote():
-    with open("static/json/quotes.json") as file:
+    
+    with open(
+        app.root_path + "/static/json/quotes.json",
+        encoding="utf-8"
+    ) as file:
         quotes = json.load(file)
         quote = random.choice(quotes['quotes'])
     return quote
